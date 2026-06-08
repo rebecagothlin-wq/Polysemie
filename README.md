@@ -26,6 +26,8 @@ Diese drei Dokumente bilden die empirische Grundlage der Studie. Jeder Text stam
 Diese Excel-Datei dokumentiert den Prozess der statistischen Validierung der Polysemie-Identifikation.
 - **Methodik:** Zwei Spanischlehrerinnen annotierten unabhängig voneinander Wörter als polysem (1) oder nicht-polysem (0).
 
+### 3. Belege und Referenzen (Anhang 2)
+Dieses Dokument enthält alle in der Arbeit genannten Belege. Die Belege sind fortlaufend nummeriert und geordnet, um eine transparente Überprüfung und Nachvollziehbarkeit der empirischen Daten zu gewährleisten.
 
 ##  Evaluationsmethodik
 Zur Bewertung der maschinellen Übersetzungen wurde eine dreistufige Skala angewandt:
